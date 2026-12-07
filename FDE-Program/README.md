@@ -14,3 +14,7 @@ The plans also cite supporting research notes (`research/01-05`) and a local cop
 Both plans follow the same order: software development and AWS cloud, then applied AI (the largest block), then customer-facing scoping, with projects and a customer-skills thread throughout. Labs use AWS as the primary cloud and provider-neutral AI tooling with Claude as the default. No certifications are required.
 
 Status: draft for review. Hour figures, tool status and the customer-skills methods are labeled as sourced, judgment or assumption inside each plan, and a pilot is recommended before relying on them.
+
+## Materials
+
+Teaching material for the 12-week plan, Weeks 1-3 so far (theory documents only; each topic has a tutor file and a learner file): [materials/12-week](materials/12-week/README.md). Draft, not yet taught or tested against a real AWS account.
